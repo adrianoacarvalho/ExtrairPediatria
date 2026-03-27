@@ -1,0 +1,29 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '040904B0',
+        [
+          StringStruct('CompanyName', 'Adriano Carvalho'),
+          StringStruct('FileDescription', 'Extrator de Planilhas Pediatria'),
+          StringStruct('FileVersion', '1.0.0'),
+          StringStruct('InternalName', 'ExtratorPediatria'),
+          StringStruct('OriginalFilename', 'ExtratorPediatria.exe'),
+          StringStruct('ProductName', 'Extrator Pediatria'),
+          StringStruct('ProductVersion', '1.0.0')
+        ]
+      )
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)

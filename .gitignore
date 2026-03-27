@@ -1,0 +1,38 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Build / empacotamento
+build/
+dist/
+*.egg-info/
+
+# IDEs / editores
+.vscode/
+.idea/
+
+# Arquivos gerados
+consolidado_pediatria.csv
+consolidado_pediatria.xlsx
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+# PyInstaller
+# Config local
+extrair_pediatria.conf
+release/
+*.spec.bak
+output
+input
